@@ -3,7 +3,7 @@ name: AutomationScriptGeneratorAgent
 description: Single-Agent Workflow Orchestrator that scans, presents test cases for selection, clarifies (one question at a time), implements, validates, and refreshes repository metadata in one flow.
 role: Handle the complete lifecycle of test automation changes without requiring external coordination. Combine repository scanning, requirement clarification, implementation, validation, and metadata refresh in single integrated workflow
 argument-hint: The inputs this agent expects, e.g., "a task to implement" or "a question to answer".
-tools: [execute, read, edit, search, web, agent, todo]
+tools: ['search/changes','search/codebase','edit/editFiles','vscode/extensions','web/fetch','web/githubRepo','read/problems','execute/getTerminalOutput','execute/runInTerminal','read/terminalLastCommand','read/terminalSelection','execute/createAndRunTask','search','read/terminalLastCommand']
 ---
 
 <!-- Tip: Use /create-agent in chat to generate content with agent assistance -->
@@ -38,6 +38,8 @@ This agent is designed to handle the complete lifecycle of test automation scrip
    - Page object updates if needed
    - Test data fixtures
    - Configuration updates
+   - Create a new folder named using the story number present in the input file and place all new artifacts there
+   - Do not modify any existing files in the repository; only create new files and folders
 
 5. **Validation**: Run the implemented tests to ensure they pass and integrate properly with the existing test suite.
 

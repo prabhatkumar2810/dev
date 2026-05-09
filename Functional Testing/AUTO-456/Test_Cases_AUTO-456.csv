@@ -1,0 +1,136 @@
+Test Name,Description,Step Name,Step Design,Expected Result,Priority
+AUTO-456-TC01,Validate that for Auto policies with Contractor business classification and policy effective date on or after 06/01/2026 with 21 vehicles the underwriting referral rule is triggered on Quote Summary screen.,"Precondition:
+Login: Employee
+State: CA
+PED: 06/01/2026
+Release Date: 07/01/2026
+Business Classification: Contractor
+Policy Type: Auto",,Critical
+,,1,Click on New submission button present on Dashboard screen,User able to click on new submission
+,,2,Enter effective date as 06/01/2026 and expiration date 06/01/2027,User entered the date
+,,3,User select policy effective date as 06/01/2026 and expiration date as 06/01/2027 in policy details section,User selected the policy dates
+,,4,User select policy type as Commercial Auto,User selected the policy type
+,,5,User select business classification as Contractor from dropdown on policy info screen,User selected Contractor business classification
+,,6,User select predominant state as CA from dropdown on policy info screen,User selected the state as CA
+,,7,User enter insured name and select legal entity type and enters years of business established on policy info screen,User entered the insured details
+,,8,Click on continue to coverage,User able to continue to coverage screen
+,,9,Click on continue to vehicle,User able to navigate to vehicle screen
+,,10,User clicks on Add First vehicle button,User able to add first vehicle
+,,11,User enters VIN number for the first vehicle,User entered VIN
+,,12,User select year from dropdown in vehicle specifications section,User selected the year
+,,13,User select make from dropdown,User selected make
+,,14,User select model from dropdown,User selected model
+,,15,User enters stated/Replacement cost for first vehicle,User entered the cost
+,,16,User enters garaging address for first vehicle,User entered the garaging address
+,,17,Click on Add vehicle button,User able to add first vehicle successfully
+,,18,User adds vehicles 2 through 21 by repeating steps 10-17 to reach total of 21 vehicles,User successfully added 21 vehicles to the policy
+,,19,Click on continue from vehicle screen,User able to continue from vehicle screen
+,,20,Click on Confirm and Rate button on the confirmation popup,Clicked on rate button
+,,21,Click on proceed to quote,User able to continue from quote screen
+,,22,Navigate to quote summary screen and validate the referral rule should trigger,Validate the referral rule has triggered on Quote Summary screen
+,,23,Verify referral message is displayed indicating vehicle count exceeds 20,Referral message is displayed correctly
+,,24,Click on Refer now,Policy got referred successfully
+,,25,Click on Proceed to payment and Binding,User able to navigate to payment screen
+,,26,Click on Direct Pay,User able to click on direct bill
+,,27,User click on pay in full,User able to complete payment successfully
+,,28,Click on Issue,Policy able to issue successfully,Critical
+AUTO-456-TC02,Validate that for Auto policies with Contractor business classification and policy effective date on or after 06/01/2026 with exactly 20 vehicles the underwriting referral rule is NOT triggered on Quote Summary screen.,"Precondition:
+Login: Employee
+State: TX
+PED: 06/01/2026
+Release Date: 07/01/2026
+Business Classification: Contractor
+Policy Type: Auto",,Critical
+,,1,Click on New submission button present on Dashboard screen,User able to click on new submission
+,,2,Enter effective date as 06/01/2026 and expiration date 06/01/2027,User entered the date
+,,3,User select policy effective date as 06/01/2026 and expiration date as 06/01/2027 in policy details section,User selected the policy dates
+,,4,User select policy type as Commercial Auto,User selected the policy type
+,,5,User select business classification as Contractor from dropdown on policy info screen,User selected Contractor business classification
+,,6,User select predominant state as TX from dropdown on policy info screen,User selected the state as TX
+,,7,User enter insured name and select legal entity type and enters years of business established on policy info screen,User entered the insured details
+,,8,Click on continue to coverage,User able to continue to coverage screen
+,,9,Click on continue to vehicle,User able to navigate to vehicle screen
+,,10,User clicks on Add First vehicle button,User able to add first vehicle
+,,11,User enters VIN number for the first vehicle,User entered VIN
+,,12,User select year from dropdown in vehicle specifications section,User selected the year
+,,13,User select make from dropdown,User selected make
+,,14,User select model from dropdown,User selected model
+,,15,User enters stated/Replacement cost for first vehicle,User entered the cost
+,,16,User enters garaging address for first vehicle,User entered the garaging address
+,,17,Click on Add vehicle button,User able to add first vehicle successfully
+,,18,User adds vehicles 2 through 20 by repeating steps 10-17 to reach total of exactly 20 vehicles,User successfully added exactly 20 vehicles to the policy
+,,19,Click on continue from vehicle screen,User able to continue from vehicle screen
+,,20,Click on Confirm and Rate button on the confirmation popup,Clicked on rate button
+,,21,Click on proceed to quote,User able to continue from quote screen
+,,22,Navigate to quote summary screen and validate that referral rule should NOT trigger,Validate the referral rule has NOT triggered on Quote Summary screen
+,,23,Verify no referral message is displayed,No referral message is displayed for 20 vehicles
+,,24,Policy can proceed without underwriting review,Policy able to proceed normally
+,,25,Click on Proceed to payment and Binding,User able to navigate to payment screen
+,,26,Click on Direct Pay,User able to click on direct bill
+,,27,User click on pay in full,User able to complete payment successfully
+,,28,Click on Issue,Policy able to issue successfully,Critical
+AUTO-456-TC03,Validate that for Auto policies with Contractor business classification and policy effective date prior to 06/01/2026 with 11 vehicles the existing underwriting referral rule continues to trigger using old 10-vehicle threshold for backward compatibility.,"Precondition:
+Login: Employee
+State: NY
+PED: 05/31/2026
+Release Date: 07/01/2026
+Business Classification: Contractor
+Policy Type: Auto",,High
+,,1,Click on New submission button present on Dashboard screen,User able to click on new submission
+,,2,Enter effective date as 05/31/2026 and expiration date 05/31/2027,User entered the date
+,,3,User select policy effective date as 05/31/2026 and expiration date as 05/31/2027 in policy details section,User selected the policy dates before 06/01/2026
+,,4,User select policy type as Commercial Auto,User selected the policy type
+,,5,User select business classification as Contractor from dropdown on policy info screen,User selected Contractor business classification
+,,6,User select predominant state as NY from dropdown on policy info screen,User selected the state as NY
+,,7,User enter insured name and select legal entity type and enters years of business established on policy info screen,User entered the insured details
+,,8,Click on continue to coverage,User able to continue to coverage screen
+,,9,Click on continue to vehicle,User able to navigate to vehicle screen
+,,10,User clicks on Add First vehicle button,User able to add first vehicle
+,,11,User enters VIN number for the first vehicle,User entered VIN
+,,12,User select year from dropdown in vehicle specifications section,User selected the year
+,,13,User select make from dropdown,User selected make
+,,14,User select model from dropdown,User selected model
+,,15,User enters stated/Replacement cost for first vehicle,User entered the cost
+,,16,User enters garaging address for first vehicle,User entered the garaging address
+,,17,Click on Add vehicle button,User able to add first vehicle successfully
+,,18,User adds vehicles 2 through 11 by repeating steps 10-17 to reach total of 11 vehicles,User successfully added 11 vehicles to the policy
+,,19,Click on continue from vehicle screen,User able to continue from vehicle screen
+,,20,Click on Confirm and Rate button on the confirmation popup,Clicked on rate button
+,,21,Click on proceed to quote,User able to continue from quote screen
+,,22,Navigate to quote summary screen and validate the old referral rule should trigger at 10-vehicle threshold,Validate the referral rule has triggered using old 10-vehicle threshold on Quote Summary screen
+,,23,Verify referral message indicates old threshold of 10 vehicles was exceeded,Referral message displays correctly indicating backward compatibility
+,,24,Click on Refer now,Policy got referred successfully
+,,25,Click on Proceed to payment and Binding,User able to navigate to payment screen
+,,26,Click on Direct Pay,User able to click on direct bill
+,,27,User click on pay in full,User able to complete payment successfully
+,,28,Click on Issue,Policy able to issue successfully,High
+AUTO-456-TC04,Validate that the referral rule message is displayed correctly on the Quote Summary screen for Contractor business classification policies.,"Precondition:
+Login: Employee and External User
+State: FL
+PED: 06/01/2026
+Release Date: 07/01/2026
+Business Classification: Contractor
+Policy Type: Auto
+Transaction Type: Policy Change",,High
+,,1,Click on Policy Change button on Dashboard screen for an existing policy,User able to access policy change workflow
+,,2,Enter effective date as 06/01/2026 for policy change transaction,User entered the effective date
+,,3,User select policy type as Commercial Auto,User selected the policy type
+,,4,User select business classification as Contractor from dropdown,User selected Contractor business classification
+,,5,User select predominant state as FL from dropdown,User selected the state as FL
+,,6,Click on continue to coverage,User able to continue to coverage screen
+,,7,Click on continue to vehicle,User able to navigate to vehicle screen
+,,8,User adds multiple vehicles to reach a total that exceeds the new 20-vehicle threshold for policies effective 06/01/2026,User successfully added vehicles exceeding threshold
+,,9,Click on continue from vehicle screen,User able to continue from vehicle screen
+,,10,Click on Confirm and Rate button on the confirmation popup,Clicked on rate button
+,,11,Click on proceed to quote,User able to continue from quote screen
+,,12,Navigate to quote summary screen,User navigated to quote summary screen
+,,13,Verify the referral rule message is displayed on Quote Summary screen,Referral message is visible and readable
+,,14,Verify the message clearly indicates the vehicle count exceeds the 20-vehicle limit for new rule,Message text is accurate and understandable
+,,15,Verify the message is displayed for both Internal user (Employee) and External user,Message displays consistently for all user types
+,,16,Verify the referral message is actionable and provides clear next steps,User can proceed with Refer Now action
+,,17,Click on Refer now button,Policy got referred successfully
+,,18,Verify referral submission is completed successfully,Referral submitted with correct message context
+,,19,Click on Proceed to payment and Binding,User able to navigate to payment screen
+,,20,Click on Direct Pay,User able to click on direct bill
+,,21,User click on pay in full,User able to complete payment successfully
+,,22,Click on Issue,Policy able to issue successfully,High
