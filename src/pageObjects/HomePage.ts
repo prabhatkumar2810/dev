@@ -53,6 +53,13 @@ export class HomePage extends BasePage {
   }
 
   /**
+   * Click new submission button
+   */
+  async clickNewSubmission(): Promise<void> {
+    await this.click('button:has-text("New Submission")');
+  }
+
+  /**
    * Click signup button
    */
   async clickSignup(): Promise<void> {
