@@ -1,0 +1,39 @@
+{
+  "name": "playwright-cucumber-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript Automation Framework with Cucumber BDD and Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cross-env HEADED=true cucumber-js",
+    "test:debug": "cross-env DEBUG=pw:api cucumber-js",
+    "test:report": "node ./reports/generateReport.js",
+    "clean": "rimraf reports/* .reports/*",
+    "lint": "eslint src",
+    "format": "prettier --write src"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "cucumber",
+    "bdd",
+    "automation",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.5.1",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^20.10.6",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "rimraf": "^5.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
