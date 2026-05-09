@@ -1,4 +1,4 @@
-import { Given, When, Then, ICustomWorld } from '@cucumber/cucumber';
+import { Given, When, Then } from '@cucumber/cucumber';
 import { HomePage } from '../pageObjects/HomePage';
 import { LoginPage } from '../pageObjects/LoginPage';
 import { PageObjectFactory } from '../pageObjects/PageObjectFactory';

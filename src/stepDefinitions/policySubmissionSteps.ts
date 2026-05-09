@@ -30,14 +30,50 @@ const policyData = {
 };
 
 Given('the business insurance application is open', async function () {
-  const baseUrl = process.env.BASE_URL || 'http://localhost:5173';
+  const baseUrl = process.env.BASE_URL;
   await this.page.goto(baseUrl);
-  await this.page.waitForLoadState('domcontentloaded');
+  await this.page.waitForLoadState('networkidle');
+  // Wait for page to be fully interactive
+  await this.page.waitForTimeout(5000);
 });
 
 When('I start a new policy submission', async function () {
-  const homePage = PageObjectFactory.createHomePage(this.page);
-  await homePage.clickNewSubmission();
+  // Try multiple selectors for the New Submission button
+  const selectors = [
+    'button:has-text("New Submission")',
+    'button:has-text("New Policy")',
+    'button:has-text("Start New")',
+    'button:has-text("Submit")',
+    'a:has-text("New Submission")',
+    'a:has-text("New Policy")',
+    '[data-testid="new-submission"]',
+    '[class*="new-submission"]'
+  ];
+  
+  let found = false;
+  for (const selector of selectors) {
+    try {
+      const element = await this.page.$(selector);
+      if (element) {
+        console.log(`Found button with selector: ${selector}`);
+        await this.page.click(selector);
+        found = true;
+        break;
+      }
+    } catch (e) {
+      // Continue to next selector
+    }
+  }
+  
+  if (!found) {
+    // If button not found, log all buttons on the page for debugging
+    const buttons = await this.page.$$('button');
+    const buttonTexts = await Promise.all(
+      buttons.map((btn: any) => btn.textContent())
+    );
+    console.log('Available buttons:', buttonTexts);
+    throw new Error(`Could not find New Submission button. Available buttons: ${buttonTexts.join(', ')}`);
+  }
 });
 
 When('I complete the policy form', async function () {

@@ -3,7 +3,7 @@ import { BasePage } from './BasePage';
 
 export class PaymentBindingPage extends BasePage {
   private brokerageOption = 'label:has-text("Brokerage")';
-  private payInFullButton = 'button:has-text("Pay In Full")';
+  private payInFullButton = 'span:has-text("Pay In Full")';
   private issuePolicyButton = 'button:has-text("Issue Policy")';
   private successMessage = 'text=Policy Issued Successfully!';
 
@@ -12,9 +12,9 @@ export class PaymentBindingPage extends BasePage {
   }
 
   async selectBrokerageOption(): Promise<void> {
-    const brokerageLabel = this.page.locator(this.brokerageOption).first();
+    const brokerageLabel = this.page.locator('//button//h3[text()="Brokerage"]').first();
     if (await brokerageLabel.isVisible()) {
-      const checkboxOrRadio = brokerageLabel.locator('input[type="checkbox"], input[type="radio"]').first();
+      const checkboxOrRadio = brokerageLabel.locator('h3[text="Brokerage"],input[type="checkbox"], input[type="radio"]').first();
       if (await checkboxOrRadio.count() > 0 && await checkboxOrRadio.isVisible()) {
         await checkboxOrRadio.check();
       } else {
