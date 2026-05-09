@@ -1,0 +1,45 @@
+{
+  "baseUrl": "http://localhost:5173",
+  "policyForm": {
+    "policyType": "Commercial Auto",
+    "effectiveDateOffsetDays": 30,
+    "businessClassification": "Contractor",
+    "predominantState": "CA",
+    "insuredName": "Avinash Test",
+    "legalEntity": "Partnership",
+    "mailingAddress": {
+      "street": "123 Main Street",
+      "city": "San Francisco",
+      "zip": "94102"
+    },
+    "yearEstablished": "2010",
+    "vehicles": [
+      { "year": "2022", "make": "Toyota", "model": "Camry", "vin": "1HGCM82633A004352" },
+      { "year": "2021", "make": "Ford", "model": "F-150", "vin": "1FTFW1E50MFB12345" },
+      { "year": "2020", "make": "Honda", "model": "Civic", "vin": "2HGFG3B55DH503239" },
+      { "year": "2023", "make": "Nissan", "model": "Altima", "vin": "1N4AL3AP5JC123456" },
+      { "year": "2019", "make": "Chevrolet", "model": "Silverado", "vin": "3GCUKREC1FG123456" },
+      { "year": "2018", "make": "BMW", "model": "X5", "vin": "5UXKR0C50F0P12345" },
+      { "year": "2017", "make": "Audi", "model": "A4", "vin": "WAUEFAFL1CN123456" },
+      { "year": "2016", "make": "Subaru", "model": "Outback", "vin": "4S4BRBCC8F3201234" },
+      { "year": "2015", "make": "Mazda", "model": "CX-5", "vin": "JM3KE2CY8F0501234" },
+      { "year": "2014", "make": "Kia", "model": "Sorento", "vin": "5XYKTDA26EG123456" }
+    ]
+  },
+  "buttons": {
+    "newSubmission": "New Submission",
+    "continueToCoverage": "Continue to Coverage",
+    "continueToVehicle": "Continue to Vehicle",
+    "addVehicle": "Add Vehicle",
+    "continueFromVehicle": "Continue",
+    "confirmAndRate": "Confirm & Rate",
+    "proceedToQuote": "Proceed to Quote",
+    "proceedToPaymentBinding": "Proceed to Payment & Binding",
+    "payInFull": "Pay In Full",
+    "issuePolicy": "Issue Policy"
+  },
+  "messages": {
+    "quoteSummaryHeader": "Quote Summary",
+    "policyIssuedSuccess": "Policy Issued Successfully!"
+  }
+}
