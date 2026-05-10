@@ -33,12 +33,18 @@ This agent is designed to handle the complete lifecycle of test automation scrip
    - Integration points
 
 4. **Implementation**: Generate and implement the automation scripts for the selected scenario including:
-   - Feature files (.feature) with Gherkin scenarios
-   - Step definition files (.ts) with Playwright interactions
-   - Page object updates if needed
-   - Test data fixtures
-   - Configuration updates
-   - Create a new folder named using the story number present in the input file and place all new artifacts there
+   - **Pattern Analysis**: Before generating automation scripts, analyze existing implementations to understand the established patterns:
+     - Review existing feature files (e.g., `features/LoginPage.feature`, `features/RegisterPage.feature`)
+     - Study existing step definitions (e.g., `src/stepDefinitions/loginSteps.ts`, `src/stepDefinitions/registerSteps.ts`)
+     - Review page objects in `src/pageObjects/` to understand the structure
+     - Analyze test data patterns in `tests/testData.json` and `AUTO-456/testData/auto456TestData.ts`
+   - Based on the established flow and patterns, generate:
+     - Feature files (.feature) with Gherkin scenarios (e.g., `features/PolicySubmission.feature`)
+     - Step definition files (.ts) with Playwright interactions (e.g., `src/stepDefinitions/policySubmissionSteps.ts`)
+     - Page object updates if needed
+     - Test data fixtures
+     - Configuration updates
+   - **Folder Structure**: Create automation scripts following this folder structure: `Functional Testing/[JIRA_NUM]/Automation Scripts` where [JIRA_NUM] is the JIRA ticket number. Place all new artifacts (feature files, step definitions, test data, etc.) within this structure.
    - Do not modify any existing files in the repository; only create new files and folders
 
 5. **Validation**: Run the implemented tests to ensure they pass and integrate properly with the existing test suite.

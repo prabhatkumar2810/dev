@@ -18,3 +18,9 @@ yarn-error.log*
 .idea/
 .pytest_cache/
 test-results/
+
+# Playwright
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

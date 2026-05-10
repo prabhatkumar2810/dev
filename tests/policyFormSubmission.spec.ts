@@ -226,7 +226,7 @@ test.describe('Policy Form Submission', () => {
     await page.waitForTimeout(5000);
 
     // Step 19: Click 'Pay In Full'
-    await page.locator('//button/div/span[text()=\'Pay in Full\']/').click();
+    await page.locator("//button/div/span[text()='Pay in Full']/").click();
     
     await page.waitForTimeout(5000);
 

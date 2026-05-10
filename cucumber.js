@@ -1,8 +1,8 @@
 module.exports = {
   default: {
-    require: ['src/stepDefinitions/hooks.ts', 'AUTO-456/stepDefinitions/auto456PolicySubmissionSteps.ts'],
+    require: ['src/stepDefinitions/hooks.ts', 'src/stepDefinitions/policySubmissionSteps.ts'],
     requireModule: ['ts-node/register'],
-    paths: ['AUTO-456/PolicySubmission.feature'],
+    paths: ['features/PolicySubmission.feature'],
     format: [
       'progress-bar',
       'html:reports/cucumber-report.html',
